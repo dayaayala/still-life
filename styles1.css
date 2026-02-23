@@ -1,0 +1,113 @@
+body {
+    background-color: rgb(237, 79, 6);
+    z-index: 1;
+    margin: 0;
+    overflow-x: hidden;
+  }
+  
+  .whitecircle {
+    width: 403px;   
+    height: 403px;  
+    background-image: linear-gradient(to right, #8b8b8b 0%, #c7c7c7 60%, #ffffff 100%);
+    border-radius: 50%;
+    position: absolute;
+    left: 10vw;
+    top: 70vh;
+    transform: translateY(-50%);
+    z-index: 3;
+  }
+  
+  .orange1 {
+    width: 216px;   
+    height: 216px;  
+    background-image: linear-gradient(to right, #f3750e 0%, #feab4d 60%, #fb9209 100%);
+    border-radius: 50%;
+    position: absolute;
+    left: 33vw;
+    top: 80vh;
+    transform: translateY(-50%);
+    z-index: 4;
+    filter: drop-shadow(0.2rem 0.2rem 0.5rem rgba(49, 49, 49, 0.7));
+  }
+  
+  .orange2 {
+    width: 144px;   
+    height: 144px;  
+    background-image: linear-gradient(to right, #f3750e 0%, #feab4d 60%, #fb9209 100%);
+    border-radius: 50%;
+    position: absolute;
+    left: 60vw;
+    top: 10vh;
+    transform: translateY(-50%);
+    z-index: 5;
+    filter: drop-shadow(0.2rem 0.2rem 0.5rem rgba(49, 49, 49, 0.7));
+  }
+  
+  .mac {
+    width: 432px;   
+    height: 576px;  
+    background-color: rgb(234, 217, 184);
+    border-radius: 10%;
+    position: absolute;
+    left: 40vw;
+    top: 50vh;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+  
+  .macscreen {
+    width: 360px;   
+    height: 288px;  
+    background-image: linear-gradient(to right, #1e1e1e 0%, #4a4a4a 50%, #1a1a1a 100%);
+    border-radius: 10%;
+    position: absolute;
+    left: 42.5vw;
+    top: 37vh;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+  
+  .bottle {
+    width: 144px;   
+    height: 432px;  
+    background-color: rgb(229, 228, 225);
+    border-radius: 10%;
+    position: absolute;
+    right: 25vw;
+    top: 65vh;
+    transform: translateY(-50%);
+    z-index: 6;
+    opacity: 50%;
+  }
+  
+  @media (max-width: 1200px) {
+
+    .whitecircle { width: 340px; height: 340px; }
+    .orange1 { width: 184px; height: 184px; }
+    .orange2 { width: 122px; height: 122px; }
+    .mac { width: 367px; height: 490px; }
+    .macscreen { width: 306px; height: 245px; }
+    .bottle { width: 122px; height: 367px; }
+  
+  }
+  @media (max-width: 900px) {
+
+    .whitecircle { width: 260px; height: 260px; }
+    .orange1 { width: 140px; height: 140px; }
+    .orange2 { width: 95px; height: 95px; }
+    .mac { width: 280px; height: 375px; }
+    .macscreen { width: 230px; height: 185px; }
+    .bottle { width: 95px; height: 280px; }
+  
+  }
+  @media (max-width: 600px) {
+
+    .whitecircle { width: 180px; height: 180px; }
+    .orange1 { width: 95px; height: 95px; }
+    .orange2 { width: 65px; height: 65px; }
+    .mac { width: 195px; height: 260px; }
+    .macscreen { width: 160px; height: 130px; }
+    .bottle { width: 65px; height: 195px; }
+  
+  }
+  
